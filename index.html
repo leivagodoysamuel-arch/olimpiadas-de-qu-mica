@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olimpiada de Química - Colegio Bicentenario</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+    /* Flecha de volver arriba */
+    #btnArriba {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      display: none;
+      background: linear-gradient(135deg, #2563eb, #14b8a6);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 48px;
+      height: 48px;
+      cursor: pointer;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      z-index: 50;
+    }
+    #btnArriba:hover {
+      transform: scale(1.1);
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-700 to-teal-500 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+      <h1 class="text-2xl font-extrabold">Olimpiada de Química - Colegio Bicentenario</h1>
+      <nav class="space-x-4 text-sm">
+        <a href="#inicio" class="hover:underline">Inicio</a>
+        <a href="#fases" class="hover:underline">Fases</a>
+        <a href="#instrucciones" class="hover:underline">Instrucciones</a>
+        <a href="#fotos" class="hover:underline">Fotos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Inicio -->
+  <section id="inicio" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Bienvenidos a la Olimpiada de Química 2025</h2>
+        <p class="mb-4">Nuestra olimpiada busca generar un espacio para jóvenes interesados en la química donde puedan medir y confrontar sus conocimientos, desarrollar habilidades y disfrutar de la ciencia mediante una competencia sana.</p>
+
+        <h3 class="text-xl font-semibold mt-6 mb-2">Objetivo General</h3>
+        <p>Generar un espacio para los jóvenes interesados en la química, en el cual se les brinde la posibilidad de medir y confrontar sus conocimientos en torno a dicha ciencia.</p>
+
+        <h3 class="text-lg font-semibold mt-4">Objetivos Específicos</h3>
+        <ul class="list-disc list-inside mt-2 space-y-1">
+          <li>Propiciar un ambiente de sana competencia para disfrutar resolviendo problemas de química.</li>
+          <li>Fomentar la participación de instituciones educativas de diferentes regiones.</li>
+          <li>Convertir la Olimpiada en una tradición que impulse el interés por la química.</li>
+        </ul>
+      </div>
+
+      <!-- Justificación + Imagen + Botón -->
+      <div class="bg-white rounded-2xl shadow p-6">
+        <h4 class="text-lg font-semibold mb-3">Justificación</h4>
+        <p class="text-sm">El modelo tradicional de enseñanza no siempre satisface a alumnos talentosos; las olimpiadas son actividades extracurriculares que complementan la formación, fomentan el aprendizaje y acercan la ciencia a estudiantes de regiones apartadas.</p>
+
+        <h4 class="text-lg font-semibold mt-6 mb-3">Anfitrión</h4>
+        <div class="mt-4 text-center">
+          <a href="https://olimpiadas.udea.edu.co/quimica/index.html" target="_blank" rel="noopener noreferrer">
+            <img src="olimpiadas-udea.jpg" alt="Universidad de Antioquia" class="mx-auto w-56 md:w-64 h-auto rounded-lg shadow border hover:scale-105 transition-transform duration-300" />
+          </a>
+        </div>
+
+        <div class="mt-6 text-center">
+          <a href="#fases" class="inline-block px-5 py-2 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition">
+            Ver Fases
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fases -->
+  <section id="fases" class="bg-white border-t py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold mb-4">Fases de la Competencia</h2>
+
+      <div class="space-y-6">
+        <article class="p-6 rounded-lg shadow-sm border">
+          <h3 class="font-semibold text-lg">Inscripción</h3>
+          <p class="mt-2">Inscripciones: del <strong>3 al 31 de marzo</strong>. Tarifas: Inscripción colectiva $13.000 (10+ participantes) o individual $18.000.</p>
+        </article>
+
+        <article class="p-6 rounded-lg shadow-sm border">
+          <h3 class="font-semibold text-lg">Primera Fase (virtual)</h3>
+          <p class="mt-2">Fecha: <strong>28 de abril - 20 de junio</strong>. Consiste en 25 preguntas de selección múltiple organizadas en 5 bloques temáticos.</p>
+        </article>
+
+        <article class="p-6 rounded-lg shadow-sm border">
+          <h3 class="font-semibold text-lg">Segunda Fase (virtual)</h3>
+          <p class="mt-2">Fecha: <strong>4 - 22 de agosto</strong>. Conformada por 2 módulos: <strong>Módulo 1</strong> (8 preguntas múltiple) y <strong>Módulo 2</strong> (4 preguntas abiertas). Tiempo límite: 2 horas. Solo un intento.</p>
+        </article>
+
+        <article class="p-6 rounded-lg shadow-sm border">
+          <h3 class="font-semibold text-lg">Fase Final (virtual)</h3>
+          <p class="mt-2">Fecha: <strong>27 de septiembre</strong>. Consta de 5 problemas. Premios y clausura: <strong>17 de octubre</strong>.</p>
+        </article>
+
+        <p class="text-sm text-gray-600">Clasificación: avanzan a la segunda fase los mejores puntajes por nivel; a la final los mejores de la segunda fase. En caso de empate se considera el tiempo de respuesta.</p>
+
+        <p class="mt-4">Consultar resultados: 
+          <a class="text-blue-600 underline" href="https://olimpiadas.udea.edu.co/quimica/resultados_individual.html" target="_blank" rel="noreferrer">Resultados individuales</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instrucciones -->
+  <section id="instrucciones" class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold mb-4">Instrucciones a tener en cuenta</h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow-sm border">
+        <h4 class="font-semibold mb-2">Presentación de pruebas</h4>
+        <ul class="list-disc list-inside space-y-2 text-sm">
+          <li>Todas las etapas son 100% virtuales.</li>
+          <li>Los clasificados a la fase final deben diligenciar un formato de verificación de datos personales y de la institución.</li>
+          <li>Respeta tiempo límite: cuando aplique (ej. 2 horas en la fase 2).</li>
+          <li>No se permiten múltiples intentos salvo lo indicado expresamente.</li>
+          <li>En caso de empate, el tiempo de respuesta determinará la clasificación.</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow-sm border">
+        <h4 class="font-semibold mb-2">Niveles y temas (grados 10 y 11)</h4>
+        <p class="text-sm mb-2">Bloques temáticos que se evaluarán:</p>
+        <ul class="list-decimal list-inside text-sm space-y-2">
+          <li><strong>Propiedades de las sustancias:</strong> estados de la materia, teoría cinético-molecular, propiedades intensivas y extensivas.</li>
+          <li><strong>Tabla periódica y estructura:</strong> periodicidad, configuración electrónica, enlaces.</li>
+          <li><strong>Estequiometría, soluciones y nomenclatura:</strong> balances, concentración, ácidos y bases, electroquímica.</li>
+          <li><strong>Trabajo experimental:</strong> instrumentos, precisión e incertidumbre, separaciones.</li>
+          <li><strong>Química orgánica:</strong> compuestos de carbono, nomenclatura básica y grupos funcionales.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fotos tipo mosaico -->
+  <section id="fotos" class="bg-white border-t py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold mb-4">Galería</h2>
+      <p class="text-sm text-gray-600 mb-6">Galería con fotos de participantes y momentos destacados.</p>
+      
+      <div class="grid md:grid-cols-2 gap-4">
+        <!-- Foto grande -->
+        <div>
+          <img src="foto1.jpg" alt="Participante destacado" class="w-full h-[460px] object-cover rounded-lg shadow-md" />
+        </div>
+        <!-- Columna derecha (dos fotos) -->
+        <div class="flex flex-col gap-4">
+          <img src="foto2.jpg" alt="Participante 2" class="w-full h-[220px] object-cover rounded-lg shadow-md" />
+          <img src="foto3.jpg" alt="Participante 3" class="w-full h-[220px] object-cover rounded-lg shadow-md" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón Volver Arriba -->
+  <button id="btnArriba" title="Volver arriba">↑</button>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-100 py-8">
+    <div class="max-w-6xl mx-auto px-6 text-sm">
+      <div class="flex flex-col md:flex-row items-center justify-between">
+        <div class="mb-4 md:mb-0">© <span id="year"></span> Colegio Bicentenario - Olimpiada de Química</div>
+        <div class="space-x-4">
+          <a href="#inicio" class="hover:underline">Inicio</a>
+          <a href="#fases" class="hover:underline">Fases</a>
+          <a href="#instrucciones" class="hover:underline">Instrucciones</a>
+          <a href="#fotos" class="hover:underline">Fotos</a>
+        </div>
+      </div>
+      <p class="mt-4 text-xs text-gray-300">Contacto: comité organizador - correo: organizacion@bicentenario.edu.co</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mostrar/ocultar botón
+    const btnArriba = document.getElementById("btnArriba");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 400) btnArriba.style.display = "block";
+      else btnArriba.style.display = "none";
+    });
+
+    // Acción del botón
+    btnArriba.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+
+</body>
+</html>
